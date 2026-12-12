@@ -1,4 +1,4 @@
-# 3D Sports Ball Trajectory Simulation
+# Aerodynamics of Top Spin in Racket Sports
 
 ## Project Overview
 
